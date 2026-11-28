@@ -3,7 +3,7 @@
  */
 export class NodeMap<T> {
 
-  private static _ID_PROP = '__mutation_summary_node_map_id__';
+  private static _ID_PROP = `__mutation_summary_node_map_id_${Math.random().toString(36).slice(2)}__`;
   private static _NEXT_ID: number = 1;
 
   private static _isIndex(s: string): boolean {
